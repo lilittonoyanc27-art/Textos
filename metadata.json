@@ -1,0 +1,6 @@
+{
+  "name": "Armenian-Spanish Travel Reader",
+  "description": "An interactive travel-themed Spanish learning platform for Armenian speakers with sentence-by-sentence translation, grammatical breakdowns, and two-player quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
